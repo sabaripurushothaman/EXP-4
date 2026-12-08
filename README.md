@@ -5,7 +5,7 @@
 
 ---
 
-## AIM
+## AIM:
 
 To study the half wave and full wave bridge rectifiers with and without filter and to observe their input and output waveforms using Proteus.
 
